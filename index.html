@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pra você, de mim</title>
+<link rel="stylesheet" href="estilo.css">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="heart" viewBox="0 0 92 85"><path d="M41 78C30 62 -5 31 7 14Q22 -4 41 37C51 4 81 -7 85 14C89 36 51 59 39 81M43 72Q95 27 81 9" /></symbol>
+<symbol id="mail" viewBox="0 0 40 32"><rect x="2" y="4" width="36" height="25" rx="3"/><path d="m3 6 17 13L37 6M3 28l12-12m22 12L25 16"/><path fill="currentColor" d="M20 21Q9 13 16 12Q18 11 20 14Q24 9 26 14Q27 16 20 21"/></symbol>
+<symbol id="star" viewBox="0 0 40 50"><path d="M20 2Q20 24 38 25Q20 26 20 48Q19 26 2 25Q19 24 20 2Z"/></symbol>
+</defs></svg>
+<div id="paper"></div><div id="petals" aria-hidden="true"></div><div id="progress"></div>
+<header>
+<a href="#inicio" class="logo"><svg><use href="#mail"/></svg>pra você</a>
+<div class="player">
+<audio id="music" src="midia/leak-it.mp3" preload="metadata" loop></audio>
+<button id="play" aria-label="Tocar música"><svg viewBox="0 0 20 20"><path d="M6 3L17 10L6 17Z"/></svg></button>
+<div class="song">Leak It <span>· FLO</span></div>
+<div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<button id="minus" aria-label="Diminuir volume">−</button><input type="range" min="0" max="100" value="45" aria-label="Volume"><button id="plus" aria-label="Aumentar volume">+</button>
+</div>
+</header>
+<nav aria-label="Partes da carta"></nav>
+<main>
+<section id="inicio" aria-label="Início">
+<div class="hero">
+<div class="intro reveal">
+<div class="eyebrow">Uma carta pra você</div>
+<h1>Eu errei.<br><em>Me desculpa.</em></h1>
+<svg class="line" viewBox="0 0 360 28"><path pathLength="1" d="M4 23Q125 -4 354 10Q197 6 84 23"/></svg>
+<p>Já escrevi e apaguei isso um monte de vezes.<br>Hoje eu resolvi te contar o que ficou aqui.</p>
+<a class="cta" id="read" href="#carta"><svg><use href="#mail"/></svg>Ler a carta</a>
+</div>
+<div class="stage reveal">
+<div class="stack" id="album"></div>
+<svg class="doodle"><use href="#heart"/></svg>
+<svg class="spark"><use href="#star"/></svg><svg class="spark tiny"><use href="#star"/></svg>
+<div class="controls"><button aria-label="Foto anterior">←</button><output>01 / 10</output><button aria-label="Próxima foto">→</button></div>
+</div>
+</div>
+<a class="scroll" href="#carta">Role pra ler<span>↓</span></a>
+</section>
+<section id="carta" aria-label="Desculpas">
+<article class="letter reveal">
+<div class="eyebrow">01 &nbsp; / &nbsp; O que eu devia ter dito</div>
+<h2>Oi, <em>você.</em></h2>
+<p>Eu queria conseguir sentar do seu lado e falar isso olhando pra você. Ia travar um pouco, eu sei. Mas a primeira coisa que eu ia dizer é que eu sinto muito por ter te magoado.</p>
+<p>Volta e meia eu repasso o que aconteceu. Penso no que eu podia ter feito diferente, no cuidado que faltou da minha parte. Eu devia ter pensado nisso na hora.</p>
+<p>Desculpa por ter agido daquele jeito. Eu errei com você e a responsabilidade é minha.</p>
+<a class="next" href="#dias">Tem mais uma coisa ↓</a>
+</article>
+</section>
+<section id="dias" aria-label="Todo dia">
+<div class="pair">
+<div class="portrait reveal"><img src="midia/6.png" alt="Você de olhos fechados ao sol"><svg><use href="#star"/></svg></div>
+<div class="thought reveal"><div class="eyebrow">02 &nbsp; / &nbsp; No meio do dia</div>
+<h2>Eu penso em você<br><em>todo dia.</em></h2>
+<p id="memory" aria-live="polite"></p>
+<button id="change" class="next">Outra lembrança ↻</button></div>
+</div>
+</section>
+<section id="falta" aria-label="Saudade">
+<div class="center reveal">
+<div class="eyebrow">03 &nbsp; / &nbsp; Saudade</div>
+<h2>Sinto falta <em>de você.</em></h2>
+<p>Principalmente dessas coisinhas aqui. Toque nas fotos.</p>
+<div class="prints"></div>
+</div>
+</section>
+<section id="fim" aria-label="Último bilhete">
+<div class="center reveal">
+<div class="eyebrow">04 &nbsp; / &nbsp; Antes de ir</div>
+<h2>Um último <em>bilhete.</em></h2>
+<button class="envelope" aria-label="Abrir último bilhete" aria-expanded="false"><b></b><span>♥</span></button>
+<div id="end" hidden><p>Você faz falta até nos dias bons. Acho que é porque, quando acontece alguma coisa boa, eu ainda tenho aquela vontade de correr pra te contar.</p><p>Me desculpa pelo que eu fiz. Se um dia você quiser falar sobre isso, eu quero te ouvir. E se preferir ficar na sua, eu vou respeitar.</p><div class="sign">Espero que você esteja bem. ♡</div></div>
+<button class="next" id="open">Abrir o bilhete</button>
+</div>
+</section>
+</main>
+<script src="carta.js"></script>
+</body></html>
